@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.3](https://github.com/seuros/bandit_machines/compare/bandit_machines/v0.7.2...bandit_machines/v0.7.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([50550ce](https://github.com/seuros/bandit_machines/commit/50550ce3f4c0a7bbc0c2928733c904d4bea178f5))
+
 ## [0.7.2](https://github.com/seuros/bandit_machines/compare/bandit_machines/v0.7.1...bandit_machines/v0.7.2) (2026-11-16)
 
 
